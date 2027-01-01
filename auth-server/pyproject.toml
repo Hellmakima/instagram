@@ -30,7 +30,7 @@ dependencies = [
     "fastapi-limiter>=0.1.6",
     "httpx>=0.28.1",
     "motor>=3.7.1",
-    "passlib[bcrypt]==1.7.4",
+    "passlib[bcrypt]==1.9.6",
     "pydantic[email]>=2.13.4",
     "pytest>=9.1.1",
     "pytest-asyncio>=1.4.0",
